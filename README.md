@@ -1,21 +1,10 @@
-# React Native Template – Praktikum PPMB
-v1
-# RN Template siap pakai utk tugas
-## 📌 Instruksi
-1. Clone repo ini
-2. Install dependencies
-   ```bash
-   npm install
-   ```
-3. Jalankan aplikasi
-   ```bash
-   npx expo start
-   ```
+# 📱 PPB 2025 - Project React Native (Expo)
 
-## 📷 Bukti Praktikum
-- Tambahkan minimal **2 screenshot** hasil running app di folder `/screenshots`.
+Halo! Selamat datang di repository ini 👋  
+Repository ini dibuat untuk memenuhi tugas mata kuliah **Pemrograman Perangkat Bergerak (PPB) 2025**.
 
-## ✅ Submission
-- Push ke repo GitHub Anda
-- Buka Pull Request (template akan muncul otomatis)
-- Pastikan CI (lint & test) **hijau** ✅
+---
+
+## 👩‍🎓 Identitas Mahasiswa
+- **Nama**: Khairunissa  
+- **NIM**: D1041221050  
